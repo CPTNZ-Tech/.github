@@ -1,0 +1,42 @@
+name: ✨ Feature request
+description: Propose a new capability or improvement
+labels: ["enhancement", "triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / motivation
+      description: What problem does this solve? Who is the user and what outcome do they need?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Supply (captain / fleet)
+        - Demand (partner / orders)
+        - Operations / dispatch / tracking
+        - Finance (wallet / billing / payouts)
+        - Platform / infrastructure
+        - Documentation
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Checks
+      options:
+        - label: This does not hardcode vertical-specific logic into the core.
+        - label: I have considered security, privacy, and audit implications.

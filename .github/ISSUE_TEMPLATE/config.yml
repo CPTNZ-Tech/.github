@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🔐 Report a security vulnerability
+    url: https://github.com/CPTNZ-Tech/.github/security/policy
+    about: Please report security issues privately — never in a public issue.
+  - name: 💬 Support & general questions
+    url: mailto:support@captains.cloud
+    about: For partner support and general questions, email us instead.

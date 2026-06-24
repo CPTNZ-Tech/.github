@@ -1,0 +1,53 @@
+name: 🐞 Bug report
+description: Report a defect in a Captains Cloud repository
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for filing a report. Please **do not** include secrets, personal data, or
+        production credentials. For security vulnerabilities, use the security policy instead.
+  - type: input
+    id: component
+    attributes:
+      label: Affected component
+      description: Service, app, or package (e.g. `services/dispatch-service`, `apps/partner-portal`).
+      placeholder: services/<name>
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the bug and its impact.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / screenshots
+      description: Paste relevant logs (redact secrets and personal data).
+      render: shell
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: local / development / staging / production
+    validations:
+      required: true
